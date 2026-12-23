@@ -44,7 +44,7 @@ else:
         long_description_content_type="text/markdown",
         author=author_name,
         license=license_text,
-        url=urls.get("Homepage", "https://github.com/Kartik-99999/mniCLI"),
+        url=urls.get("Homepage", "https://github.com/Kartik-99999/omniCLI"),
         project_urls=urls,
         python_requires=proj.get("requires-python", ">=3.9"),
         classifiers=proj.get("classifiers") or [],

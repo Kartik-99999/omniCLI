@@ -1,6 +1,6 @@
 # Contributing to OmniCLI
 
-Thank you for helping improve **OmniCLI** (`https://github.com/Kartik-99999/mniCLI`). This guide documents repository invariants, local test workflows, and review expectations.
+Thank you for helping improve **OmniCLI** (`https://github.com/Kartik-99999/omniCLI`). This guide documents repository invariants, local test workflows, and review expectations.
 
 ## Design & Runtime Invariants
 
@@ -13,7 +13,7 @@ Thank you for helping improve **OmniCLI** (`https://github.com/Kartik-99999/mniC
 ## Local Setup
 
 ```bash
-git clone https://github.com/Kartik-99999/mniCLI.git omnicli
+git clone https://github.com/Kartik-99999/omniCLI.git omnicli
 cd omnicli
 python3 -m pip install --no-build-isolation --no-deps -e .
 ```

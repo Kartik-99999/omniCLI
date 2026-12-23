@@ -25,9 +25,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Kartik-99999/mniCLI"
-Repository = "https://github.com/Kartik-99999/mniCLI"
-Issues = "https://github.com/Kartik-99999/mniCLI/issues"
+Homepage = "https://github.com/Kartik-99999/omniCLI"
+Repository = "https://github.com/Kartik-99999/omniCLI"
+Issues = "https://github.com/Kartik-99999/omniCLI/issues"
 
 [project.scripts]
 omnicli = "omnicli.cli:main"
