@@ -5,8 +5,8 @@ Run Claude Code, Codex, and other AI coding CLIs as one team. Split work into ta
 ## Try it without an AI account
 
 ```bash
-git clone https://github.com/Kartik-99999/mniCLI.git
-cd mniCLI
+git clone https://github.com/Kartik-99999/omniCLI.git
+cd omniCLI
 python3 -m omnicli eval --simulate-routing --no-save
 ```
 
